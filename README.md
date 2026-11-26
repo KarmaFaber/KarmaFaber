@@ -21,9 +21,10 @@ Software Developer specialized in **low-level systems programming (C/C++)**, POS
 
 My technical approach combines low-level memory rigor (zero-leak tolerance verified with Valgrind) with over 8 years of prior professional background in regulatory compliance, technical auditing, and structured problem-solving.
 
-* **Systems & Networking**: Raw sockets (`SOCK_RAW`), non-blocking I/O multiplexing (`epoll`/`poll`/`select`), and kernel signal management.
-* **Concurrency & IPC**: Deterministic multi-threading with POSIX threads (`pthreads`), race-condition mitigation via mutexes, process trees (`fork`/`execve`), and anonymous pipelines.
-* **Defensive Engineering & QA**: Development of custom test harnesses and automated scripts in Bash/C to stress parsers, detect memory corruption boundaries, and prevent edge-case regressions.
+- **Systems & Networking**: Raw sockets (`SOCK_RAW`), non-blocking I/O multiplexing (`epoll`/`poll`/`select`), and kernel signal management.
+- **Memory & Virtual Address Space**: Custom dynamic allocators (`malloc`/`free`) via `mmap`/`munmap`, 16-byte alignment, and `LD_PRELOAD` shared library injection.
+- **Concurrency & IPC**: Deterministic multi-threading with POSIX threads (`pthreads`), race-condition mitigation via mutexes, process trees (`fork`/`execve`), and anonymous pipelines.
+- **Defensive Engineering & QA**: Automated test harnesses in Bash/C, `valgrind`, `strace`, `GDB`, Linux Kernel C coding style conventions, and strict static/compiler checks (`-Wall -Wextra -Werror`).
 
 ---
 
@@ -57,6 +58,7 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
       <img src="https://img.shields.io/badge/Bash_Scripting-000000?style=flat-square&logo=gnu-bash&logoColor=white">&nbsp;
       <img src="https://img.shields.io/badge/Custom_Test_Harnesses-24292e?style=flat-square">&nbsp;
       <img src="https://img.shields.io/badge/Valgrind-24292e?style=flat-square">&nbsp;
+      <img src="https://img.shields.io/badge/strace-24292e?style=flat-square">&nbsp;
       <img src="https://img.shields.io/badge/GDB-3949AB?style=flat-square">&nbsp;
       <img src="https://img.shields.io/badge/AddressSanitizer-D32F2F?style=flat-square">
     </td>
@@ -104,10 +106,11 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 * **[cub3D](https://github.com/KarmaFaber/42_CommonCore/tree/main/11_cub3D)**: 3D raycasting engine written in C applying DDA linear traversal, real-time matrix rendering, and boundary collision bounding.
 * **[Inception](https://github.com/KarmaFaber/42_CommonCore/tree/main/13_inception)** & **Born2beRoot**: Multi-container infrastructure orchestration and Linux server security hardening (LVM with LUKS encryption, UFW, AppArmor).
 
-#### 🌐 [42_OutCore (Low-Level Networking Suite)](https://github.com/KarmaFaber/42_OutCore)
-*Advanced systems and network protocol utilities interfacing directly with Layer 3/4 network boundaries:*
-* **[ft_ping](https://github.com/KarmaFaber/42_OutCore/tree/main/01_ft_ping)**: Custom network diagnosis utility using raw sockets (`SOCK_RAW`, `IPPROTO_ICMP`), manual RFC 1071 checksum calculation, and microsecond RTT statistics.
-* **[ft_traceroute](https://github.com/KarmaFaber/42_OutCore/tree/main/02_ft_traceroute)**: Network path discovery tool manipulating Time-to-Live (`IP_TTL`) fields to trace intermediate gateways and process ICMP Time Exceeded packets.
+#### 🌐 [42_OutCore (Low-Level Networking & Systems Suite)](https://github.com/KarmaFaber/42_OutCore)
+*Advanced systems and network protocol utilities interfacing directly with Layer 3/4 network boundaries and virtual memory:*
+- **[malloc](https://github.com/KarmaFaber/42_OutCore/tree/main/04_malloc)**: Thread-safe custom dynamic memory allocator (`libft_malloc.so` / `LD_PRELOAD`) using `mmap`/`munmap` (`TINY`/`SMALL`/`LARGE` zones), 16-byte alignment, POSIX mutex synchronization, and diagnostic heap dumps (`show_alloc_mem_ex`).
+- **[ft_ping](https://github.com/KarmaFaber/42_OutCore/tree/main/01_ft_ping)**: Custom network diagnosis utility using raw sockets (`SOCK_RAW`, `IPPROTO_ICMP`), manual RFC 1071 checksum calculation, and microsecond RTT statistics.
+- **[ft_traceroute](https://github.com/KarmaFaber/42_OutCore/tree/main/02_ft_traceroute)**: Network path discovery tool manipulating Time-to-Live (`IP_TTL`) fields to trace intermediate gateways and process ICMP Time Exceeded packets.
 
 #### 🧪 Dedicated Test Suites & QA Frameworks
 * **[test_parse_webserv](https://github.com/KarmaFaber/test_parse_webserv)**: Automated stress-testing framework fuzzing configuration parsers with malformed tokens and broken scope boundaries via Bash.
