@@ -97,6 +97,17 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 
 ### 📂 Engineering Portfolios & Repositories
 
+#### ⚡ [malloc_philo_own (Cross-Platform Custom Allocator & Concurrency Lab)](https://github.com/KarmaFaber/malloc_philo_own)
+*Experimental C systems project merging a custom dynamic memory allocator with a multi-threaded Dining Philosophers engine across Linux/WSL and Windows 10 (MinGW-w64):*
+- **Custom Heap & Concurrency Stress**: Integrates `TINY`/`SMALL`/`LARGE` memory zones (`mmap`/`VirtualAlloc`, 16-byte alignment, mutex synchronization) directly into a high-contention `pthreads`/`winpthreads` simulation.
+- **Cross-Platform Diagnostics**: Benchmarks virtual memory layouts, CRT startup allocations, and heap snapshots (`show_alloc_mem_ex`) across Linux (`valgrind`, `strace`) and native Windows (`GetTickCount64`/`Sleep`).
+
+#### 🌐 [42_OutCore (Low-Level Networking & Systems Suite)](https://github.com/KarmaFaber/42_OutCore)
+*Advanced systems and network protocol utilities interfacing directly with Layer 3/4 network boundaries and virtual memory:*
+- **[malloc](https://github.com/KarmaFaber/42_OutCore/tree/main/04_malloc)**: Thread-safe custom dynamic memory allocator (`libft_malloc.so` / `LD_PRELOAD`) using `mmap`/`munmap` (`TINY`/`SMALL`/`LARGE` zones), 16-byte alignment, POSIX mutex synchronization, and diagnostic heap dumps (`show_alloc_mem_ex`).
+- **[ft_ping](https://github.com/KarmaFaber/42_OutCore/tree/main/01_ft_ping)**: Custom network diagnosis utility using raw sockets (`SOCK_RAW`, `IPPROTO_ICMP`), manual RFC 1071 checksum calculation, and microsecond RTT statistics.
+- **[ft_traceroute](https://github.com/KarmaFaber/42_OutCore/tree/main/02_ft_traceroute)**: Network path discovery tool manipulating Time-to-Live (`IP_TTL`) fields to trace intermediate gateways and process ICMP Time Exceeded packets.
+
 #### 🏛️ [42_CommonCore (Systems & Software Monorepo)](https://github.com/KarmaFaber/42_CommonCore)
 *Central monorepo containing systems programming, networking architectures, and modern C++ implementations:*
 * **[webserv](https://github.com/KarmaFaber/42_CommonCore/tree/main/14_webserv)**: Non-blocking HTTP/1.1 server compliant with RFC 7230 using I/O multiplexing (`select`/`poll`/`epoll`), dynamic CGI execution, and custom config parsing. Written in C and C++. 
@@ -105,12 +116,6 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 * **[C++ Modules (00–09)](https://github.com/KarmaFaber/42_CommonCore/tree/main/12_CPPs)**: Deep dive into OOP rigor, Orthodox Canonical Form (RAII), exception hierarchies, template metaprogramming, and STL time-complexity optimization ($O(N \log N)$).
 * **[cub3D](https://github.com/KarmaFaber/42_CommonCore/tree/main/11_cub3D)**: 3D raycasting engine written in C applying DDA linear traversal, real-time matrix rendering, and boundary collision bounding.
 * **[Inception](https://github.com/KarmaFaber/42_CommonCore/tree/main/13_inception)** & **Born2beRoot**: Multi-container infrastructure orchestration and Linux server security hardening (LVM with LUKS encryption, UFW, AppArmor).
-
-#### 🌐 [42_OutCore (Low-Level Networking & Systems Suite)](https://github.com/KarmaFaber/42_OutCore)
-*Advanced systems and network protocol utilities interfacing directly with Layer 3/4 network boundaries and virtual memory:*
-- **[malloc](https://github.com/KarmaFaber/42_OutCore/tree/main/04_malloc)**: Thread-safe custom dynamic memory allocator (`libft_malloc.so` / `LD_PRELOAD`) using `mmap`/`munmap` (`TINY`/`SMALL`/`LARGE` zones), 16-byte alignment, POSIX mutex synchronization, and diagnostic heap dumps (`show_alloc_mem_ex`).
-- **[ft_ping](https://github.com/KarmaFaber/42_OutCore/tree/main/01_ft_ping)**: Custom network diagnosis utility using raw sockets (`SOCK_RAW`, `IPPROTO_ICMP`), manual RFC 1071 checksum calculation, and microsecond RTT statistics.
-- **[ft_traceroute](https://github.com/KarmaFaber/42_OutCore/tree/main/02_ft_traceroute)**: Network path discovery tool manipulating Time-to-Live (`IP_TTL`) fields to trace intermediate gateways and process ICMP Time Exceeded packets.
 
 #### 🧪 Dedicated Test Suites & QA Frameworks
 * **[test_parse_webserv](https://github.com/KarmaFaber/test_parse_webserv)**: Automated stress-testing framework fuzzing configuration parsers with malformed tokens and broken scope boundaries via Bash.
