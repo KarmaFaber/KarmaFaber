@@ -15,7 +15,7 @@
 
 <img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### // 01 — Profile & Value Proposition
+### <span style="color:#6b1d5c">01 — Profile & Value Proposition</span>
 
 Software Developer specialized in **low-level systems programming (C/C++)**, POSIX APIs, and network protocol engineering. Trained through an intensive, project-driven curriculum at **42 Madrid** (+2,000 hours of practical engineering), implementing robust software from scratch without external high-level libraries under rigorous peer-review evaluations.
 
@@ -28,7 +28,7 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 
 <img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### // 02 — Technical Stack
+### <span style="color:#6b1d5c">02 — Technical Stack</span>
 
 <table>
   <tr>
@@ -76,19 +76,39 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 
 <img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### // 03 — Activity & Statistics
+### <span style="color:#6b1d5c">03 — Engineering Highlights & Core Focus</span>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg"/>
-    <img src="assets/metrics-light.svg" alt="GitHub activity, repositories and language metrics" width="100%" height="auto"/>
-  </picture>
-</div>
+<table align="center" border="0" cellpadding="8" cellspacing="0">
+  <tr>
+    <td align="center">
+      <strong>Core Languages</strong><br/><br/>
+      <img src="https://img.shields.io/badge/C%20(Primary)-581c5c?style=flat-square&logo=c&logoColor=white" alt="C (Primary)"/>&nbsp;
+      <img src="https://img.shields.io/badge/C%2B%2B%20(Modern%20%26%20OOP)-2e1065?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ (Modern & OOP)"/>&nbsp;
+      <img src="https://img.shields.io/badge/POSIX%20Shell%20%2F%20Bash-12091c?style=flat-square&logo=gnu-bash&logoColor=white" alt="POSIX Shell / Bash"/>&nbsp;
+      <img src="https://img.shields.io/badge/Makefile%20%26%20SQL-3b1d5e?style=flat-square" alt="Makefile & SQL"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Engineering Benchmarks</strong><br/><br/>
+      <img src="assets/hands-on-systems.svg" alt="+2,000h Hands-On Systems"/>&nbsp;
+      <img src="https://img.shields.io/badge/Zero--Leak%20Memory%20Rigor-581c5c?style=flat-square" alt="Zero-Leak Memory Rigor"/>&nbsp;
+      <img src="https://img.shields.io/badge/From--Scratch%20Architecture-2e1065?style=flat-square" alt="From-Scratch Architecture"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Primary Focus</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Linux%20Kernel%20Space%20%26%20Syscalls-12091c?style=flat-square&logo=linux&logoColor=white" alt="Linux Kernel Space & Syscalls"/>&nbsp;
+      <img src="https://img.shields.io/badge/Raw%20Sockets%20%26%20Multiplexing-581c5c?style=flat-square&logo=wireshark&logoColor=f59e0b" alt="Raw Sockets & Multiplexing"/>&nbsp;
+      <img src="https://img.shields.io/badge/Concurrency%20%26%20Mutex%20Sync-2e1065?style=flat-square&logo=cplusplus&logoColor=f59e0b" alt="Concurrency & Mutex Sync"/>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### // 04 — Engineering Portfolios & Repositories
+### <span style="color:#6b1d5c">04 — Engineering Portfolios & Repositories</span>
 
 #### ▸ [malloc_philo_own (Cross-Platform Custom Allocator & Concurrency Lab)](https://github.com/KarmaFaber/malloc_philo_own)
 *Experimental C systems project merging a custom dynamic memory allocator with a multi-threaded Dining Philosophers engine across Linux/WSL and Windows 10 (MinGW-w64):*
@@ -115,20 +135,12 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 * **[ft_printf_test](https://github.com/KarmaFaber/ft_printf_test)**: Differential test harness benchmarking formatting flags, pointer addresses, and integer overflows against system `glibc`.
 * **[GetNextLine_test](https://github.com/KarmaFaber/GetNextLine_test)**: Boundary test suite stressing buffer memory allocations (`1B` to `10MB`) and file descriptor handling under continuous Valgrind auditing.
 
-### // 05 — Code Quality & Static Analysis Compliance
+### <span style="color:#6b1d5c">05 — Code Quality & Static Analysis Compliance</span>
 All C source code strictly adheres to an uncompromising, safety-oriented coding standard inspired by the **Linux Kernel Coding Style** and defensive systems programming guidelines:
 - **Modularity & Complexity Limits**: Functions are capped at 25 lines with strict cyclomatic complexity constraints (maximum of 4 parameters and 5 local variables per function).
 - **Predictable Control Flow**: Prohibition of global variables, goto statements, and uncontrolled side effects to ensure predictable memory states.
 - **Deterministic Resource Management**: Every allocation is audited for immediate null-pointer validation and symmetric deallocation (zero dangling pointers / zero memory leaks).
 - **Automated Style & Linter Enforcement**: Codebase validated against static style conformance linters prior to compilation with strict warning flags (`-Wall -Wextra -Werror`).
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KarmaFaber/KarmaFaber/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KarmaFaber/KarmaFaber/output/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/KarmaFaber/KarmaFaber/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%"/>
-  </picture>
-</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?color=0:2e1065,50:581c5c,100:12091c&height=85&section=footer&type=waving" alt="" width="100%"/>
