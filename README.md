@@ -135,6 +135,8 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 * **[ft_printf_test](https://github.com/KarmaFaber/ft_printf_test)**: Differential test harness benchmarking formatting flags, pointer addresses, and integer overflows against system `glibc`.
 * **[GetNextLine_test](https://github.com/KarmaFaber/GetNextLine_test)**: Boundary test suite stressing buffer memory allocations (`1B` to `10MB`) and file descriptor handling under continuous Valgrind auditing.
 
+<img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
+
 ### <span style="color:#6b1d5c">05 — Code Quality & Static Analysis Compliance</span>
 All C source code strictly adheres to an uncompromising, safety-oriented coding standard inspired by the **Linux Kernel Coding Style** and defensive systems programming guidelines:
 - **Modularity & Complexity Limits**: Functions are capped at 25 lines with strict cyclomatic complexity constraints (maximum of 4 parameters and 5 local variables per function).
