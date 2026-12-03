@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?color=0:0f172a,50:1d3557,100:2b5876&height=150&section=header&text=Karma%20Faber&fontSize=32&type=waving&fontColor=f5f6f7" alt="Karma Faber Header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?color=0:12091c,50:581c5c,100:2e1065&height=145&section=header&text=Karma%20Faber&fontSize=32&type=waving&fontColor=f8fafc" alt="Karma Faber Header" width="100%"/>
 
   <h3>C / C++ Software Developer | Linux Systems, Networking & Concurrency</h3>
 
@@ -8,14 +8,14 @@
     <a href="https://www.linkedin.com/in/mariaz-/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <img src="https://img.shields.io/badge/Focus-Systems%20%26%20Networking-1f2633?style=flat-square&logo=linux&logoColor=e6e9ef" alt="Focus"/>
-    <img src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-lightgrey?style=flat-square&logo=googlemaps&logoColor=64748b" alt="Location"/>
+    <img src="https://img.shields.io/badge/Focus-Systems%20%26%20Networking-581c5c?style=flat-square&logo=linux&logoColor=white" alt="Focus"/>
+    <img src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-181b23?style=flat-square&logo=googlemaps&logoColor=f59e0b" alt="Location"/>
   </p>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### 🛠️ Profile & Value Proposition
+### // 01 — Profile & Value Proposition
 
 Software Developer specialized in **low-level systems programming (C/C++)**, POSIX APIs, and network protocol engineering. Trained through an intensive, project-driven curriculum at **42 Madrid** (+2,000 hours of practical engineering), implementing robust software from scratch without external high-level libraries under rigorous peer-review evaluations.
 
@@ -26,9 +26,9 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 - **Concurrency & IPC**: Deterministic multi-threading with POSIX threads (`pthreads`), race-condition mitigation via mutexes, process trees (`fork`/`execve`), and anonymous pipelines.
 - **Defensive Engineering & QA**: Automated test harnesses in Bash/C, `valgrind`, `strace`, `GDB`, Linux Kernel C coding style conventions, and strict static/compiler checks (`-Wall -Wextra -Werror`).
 
----
+<img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### 💻 Technical Stack
+### // 02 — Technical Stack
 
 <table>
   <tr>
@@ -74,9 +74,9 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### 📊 Activity & Statistics
+### // 03 — Activity & Statistics
 
 <div align="center">
   <picture>
@@ -86,22 +86,22 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
   </picture>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?color=0:12091c,50:6b1d5c,100:f59e0b&height=3&section=header&type=rect" width="100%" alt=""/>
 
-### 📂 Engineering Portfolios & Repositories
+### // 04 — Engineering Portfolios & Repositories
 
-#### ⚡ [malloc_philo_own (Cross-Platform Custom Allocator & Concurrency Lab)](https://github.com/KarmaFaber/malloc_philo_own)
+#### ▸ [malloc_philo_own (Cross-Platform Custom Allocator & Concurrency Lab)](https://github.com/KarmaFaber/malloc_philo_own)
 *Experimental C systems project merging a custom dynamic memory allocator with a multi-threaded Dining Philosophers engine across Linux/WSL and Windows 10 (MinGW-w64):*
 - **Custom Heap & Concurrency Stress**: Integrates `TINY`/`SMALL`/`LARGE` memory zones (`mmap`/`VirtualAlloc`, 16-byte alignment, mutex synchronization) directly into a high-contention `pthreads`/`winpthreads` simulation.
 - **Cross-Platform Diagnostics**: Benchmarks virtual memory layouts, CRT startup allocations, and heap snapshots (`show_alloc_mem_ex`) across Linux (`valgrind`, `strace`) and native Windows (`GetTickCount64`/`Sleep`).
 
-#### 🌐 [42_OutCore (Low-Level Networking & Systems Suite)](https://github.com/KarmaFaber/42_OutCore)
+#### ▸ [42_OutCore (Low-Level Networking & Systems Suite)](https://github.com/KarmaFaber/42_OutCore)
 *Advanced systems and network protocol utilities interfacing directly with Layer 3/4 network boundaries and virtual memory:*
 - **[malloc](https://github.com/KarmaFaber/42_OutCore/tree/main/04_malloc)**: Thread-safe custom dynamic memory allocator (`libft_malloc.so` / `LD_PRELOAD`) using `mmap`/`munmap` (`TINY`/`SMALL`/`LARGE` zones), 16-byte alignment, POSIX mutex synchronization, and diagnostic heap dumps (`show_alloc_mem_ex`).
 - **[ft_ping](https://github.com/KarmaFaber/42_OutCore/tree/main/01_ft_ping)**: Custom network diagnosis utility using raw sockets (`SOCK_RAW`, `IPPROTO_ICMP`), manual RFC 1071 checksum calculation, and microsecond RTT statistics.
 - **[ft_traceroute](https://github.com/KarmaFaber/42_OutCore/tree/main/02_ft_traceroute)**: Network path discovery tool manipulating Time-to-Live (`IP_TTL`) fields to trace intermediate gateways and process ICMP Time Exceeded packets.
 
-#### 🏛️ [42_CommonCore (Systems & Software Monorepo)](https://github.com/KarmaFaber/42_CommonCore)
+#### ▸ [42_CommonCore (Systems & Software Monorepo)](https://github.com/KarmaFaber/42_CommonCore)
 *Central monorepo containing systems programming, networking architectures, and modern C++ implementations:*
 * **[webserv](https://github.com/KarmaFaber/42_CommonCore/tree/main/14_webserv)**: Non-blocking HTTP/1.1 server compliant with RFC 7230 using I/O multiplexing (`select`/`poll`/`epoll`), dynamic CGI execution, and custom config parsing. Written in C and C++.
 * **[minishell](https://github.com/KarmaFaber/42_CommonCore/tree/main/9_minishell)**: POSIX command interpreter with AST parsing, pipeline architecture (`pipe`/`dup2`), process trees (`fork`/`execve`), and asynchronous signal handlers.
@@ -110,12 +110,12 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 * **[cub3D](https://github.com/KarmaFaber/42_CommonCore/tree/main/11_cub3D)**: 3D raycasting engine written in C applying DDA linear traversal, real-time matrix rendering, and boundary collision bounding.
 * **[Inception](https://github.com/KarmaFaber/42_CommonCore/tree/main/13_inception)** & **Born2beRoot**: Multi-container infrastructure orchestration and Linux server security hardening (LVM with LUKS encryption, UFW, AppArmor).
 
-#### 🧪 Dedicated Test Suites & QA Frameworks
+#### ▸ Dedicated Test Suites & QA Frameworks
 * **[test_parse_webserv](https://github.com/KarmaFaber/test_parse_webserv)**: Automated stress-testing framework fuzzing configuration parsers with malformed tokens and broken scope boundaries via Bash.
 * **[ft_printf_test](https://github.com/KarmaFaber/ft_printf_test)**: Differential test harness benchmarking formatting flags, pointer addresses, and integer overflows against system `glibc`.
 * **[GetNextLine_test](https://github.com/KarmaFaber/GetNextLine_test)**: Boundary test suite stressing buffer memory allocations (`1B` to `10MB`) and file descriptor handling under continuous Valgrind auditing.
 
-### 📏 Code Quality & Static Analysis Compliance
+### // 05 — Code Quality & Static Analysis Compliance
 All C source code strictly adheres to an uncompromising, safety-oriented coding standard inspired by the **Linux Kernel Coding Style** and defensive systems programming guidelines:
 - **Modularity & Complexity Limits**: Functions are capped at 25 lines with strict cyclomatic complexity constraints (maximum of 4 parameters and 5 local variables per function).
 - **Predictable Control Flow**: Prohibition of global variables, goto statements, and uncontrolled side effects to ensure predictable memory states.
@@ -131,5 +131,5 @@ All C source code strictly adheres to an uncompromising, safety-oriented coding 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?color=0:0f172a,50:1d3557,100:2b5876&height=90&section=footer&type=waving" alt="" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?color=0:2e1065,50:581c5c,100:12091c&height=85&section=footer&type=waving" alt="" width="100%"/>
 </div>
