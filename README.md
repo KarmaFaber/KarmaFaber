@@ -1,15 +1,15 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?color=0:1408d0,50:0860d0,100:08c4d0&height=220&section=header&text=Karma%20Faber&fontSize=32&type=waving&fontColor=ffffff&animation=fadeIn" alt="Karma Faber Header" width="100%"/>
-  
+  <img src="https://capsule-render.vercel.app/api?color=0:0f172a,50:1d3557,100:2b5876&height=150&section=header&text=Karma%20Faber&fontSize=32&type=waving&fontColor=f5f6f7" alt="Karma Faber Header" width="100%"/>
+
   <h3>C / C++ Software Developer | Linux Systems, Networking & Concurrency</h3>
 
   <p>
     <a href="https://www.linkedin.com/in/mariaz-/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <img src="https://img.shields.io/badge/Focus-Systems%20%26%20Networking-000000?style=flat-square&logo=linux&logoColor=white" alt="Focus"/>
-    <img src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-lightgrey?style=flat-square&logo=googlemaps&logoColor=red" alt="Location"/>
+    <img src="https://img.shields.io/badge/Focus-Systems%20%26%20Networking-1f2633?style=flat-square&logo=linux&logoColor=e6e9ef" alt="Focus"/>
+    <img src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-lightgrey?style=flat-square&logo=googlemaps&logoColor=64748b" alt="Location"/>
   </p>
 </div>
 
@@ -34,42 +34,42 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
   <tr>
     <td><strong>Programming Languages</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/-C-007ACC?style=flat-square&logo=c&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/-C++-007ACC?style=flat-square&logo=cplusplus&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/-Bash-000000?style=flat-square&logo=gnu-bash&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
+      <img src="https://img.shields.io/badge/-C-007ACC?style=flat-square&logo=c&logoColor=white" alt="C"/>&nbsp;
+      <img src="https://img.shields.io/badge/-C%2B%2B-007ACC?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>&nbsp;
+      <img src="https://img.shields.io/badge/-Bash-000000?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash"/>&nbsp;
+      <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
     </td>
   </tr>
   <tr>
     <td><strong>Systems & Networking</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">&nbsp;
-      <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/POSIX_API-3776AB?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/Raw_Sockets-00599C?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/I/O_Multiplexing-00599C?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/pthreads-4A154B?style=flat-square">
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>&nbsp;
+      <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian"/>&nbsp;
+      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"/>&nbsp;
+      <img src="https://img.shields.io/badge/POSIX_API-3776AB?style=flat-square" alt="POSIX API"/>&nbsp;
+      <img src="https://img.shields.io/badge/Raw_Sockets-00599C?style=flat-square" alt="Raw Sockets"/>&nbsp;
+      <img src="https://img.shields.io/badge/I%2FO_Multiplexing-00599C?style=flat-square" alt="I/O Multiplexing"/>&nbsp;
+      <img src="https://img.shields.io/badge/pthreads-4A154B?style=flat-square" alt="pthreads"/>
     </td>
   </tr>
   <tr>
     <td><strong>QA, Testing & Scripting</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Bash_Scripting-000000?style=flat-square&logo=gnu-bash&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/Custom_Test_Harnesses-24292e?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/Valgrind-24292e?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/strace-24292e?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/GDB-3949AB?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/AddressSanitizer-D32F2F?style=flat-square">
+      <img src="https://img.shields.io/badge/Bash_Scripting-000000?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash Scripting"/>&nbsp;
+      <img src="https://img.shields.io/badge/Custom_Test_Harnesses-24292e?style=flat-square" alt="Custom Test Harnesses"/>&nbsp;
+      <img src="https://img.shields.io/badge/Valgrind-24292e?style=flat-square" alt="Valgrind"/>&nbsp;
+      <img src="https://img.shields.io/badge/strace-24292e?style=flat-square" alt="strace"/>&nbsp;
+      <img src="https://img.shields.io/badge/GDB-3949AB?style=flat-square" alt="GDB"/>&nbsp;
+      <img src="https://img.shields.io/badge/AddressSanitizer-D32F2F?style=flat-square" alt="AddressSanitizer"/>
     </td>
   </tr>
   <tr>
     <td><strong>Toolchain & Infrastructure</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/GNU_Make-000000?style=flat-square">&nbsp;
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">&nbsp;
-      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>&nbsp;
+      <img src="https://img.shields.io/badge/GNU_Make-000000?style=flat-square" alt="GNU Make"/>&nbsp;
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>&nbsp;
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
     </td>
   </tr>
 </table>
@@ -79,18 +79,11 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 ### 📊 Activity & Statistics
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=KarmaFaber&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" alt="KarmaFaber Stats" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarmaFaber&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KarmaFaber&theme=tokyonight&hide_border=true" alt="KarmaFaber Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg"/>
+    <img src="assets/metrics-light.svg" alt="GitHub activity, repositories and language metrics" width="100%" height="auto"/>
+  </picture>
 </div>
 
 ---
@@ -110,7 +103,7 @@ My technical approach combines low-level memory rigor (zero-leak tolerance verif
 
 #### 🏛️ [42_CommonCore (Systems & Software Monorepo)](https://github.com/KarmaFaber/42_CommonCore)
 *Central monorepo containing systems programming, networking architectures, and modern C++ implementations:*
-* **[webserv](https://github.com/KarmaFaber/42_CommonCore/tree/main/14_webserv)**: Non-blocking HTTP/1.1 server compliant with RFC 7230 using I/O multiplexing (`select`/`poll`/`epoll`), dynamic CGI execution, and custom config parsing. Written in C and C++. 
+* **[webserv](https://github.com/KarmaFaber/42_CommonCore/tree/main/14_webserv)**: Non-blocking HTTP/1.1 server compliant with RFC 7230 using I/O multiplexing (`select`/`poll`/`epoll`), dynamic CGI execution, and custom config parsing. Written in C and C++.
 * **[minishell](https://github.com/KarmaFaber/42_CommonCore/tree/main/9_minishell)**: POSIX command interpreter with AST parsing, pipeline architecture (`pipe`/`dup2`), process trees (`fork`/`execve`), and asynchronous signal handlers.
 * **[philosophers](https://github.com/KarmaFaber/42_CommonCore/tree/main/8_philosophers)**: Concurrency engine solving the Dining Philosophers problem with POSIX threads, fine-grained mutex isolation, and real-time microsecond clocks.
 * **[C++ Modules (00–09)](https://github.com/KarmaFaber/42_CommonCore/tree/main/12_CPPs)**: Deep dive into OOP rigor, Orthodox Canonical Form (RAII), exception hierarchies, template metaprogramming, and STL time-complexity optimization ($O(N \log N)$).
@@ -128,29 +121,15 @@ All C source code strictly adheres to an uncompromising, safety-oriented coding 
 - **Predictable Control Flow**: Prohibition of global variables, goto statements, and uncontrolled side effects to ensure predictable memory states.
 - **Deterministic Resource Management**: Every allocation is audited for immediate null-pointer validation and symmetric deallocation (zero dangling pointers / zero memory leaks).
 - **Automated Style & Linter Enforcement**: Codebase validated against static style conformance linters prior to compilation with strict warning flags (`-Wall -Wextra -Werror`).
----
 
-<!-- SNAKE GAME -->
-<div align="center" style="margin-top: 20px;">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Snake Game" width="100%"/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KarmaFaber/KarmaFaber/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KarmaFaber/KarmaFaber/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/KarmaFaber/KarmaFaber/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%"/>
+  </picture>
 </div>
 
-<!-- FOOTER -->
-<hr>
-<div align="center" width="100" style="margin-bottom:20px">
-  <img src="https://capsule-render.vercel.app/api?color=0:1408d0,50:0860d0,100:08c4d0&height=100&section=footer&fontSize=30&type=waving&fontColor=fefefe" alt="footer" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?color=0:0f172a,50:1d3557,100:2b5876&height=90&section=footer&type=waving" alt="" width="100%"/>
 </div>
-
-
-<!--
-USED:
-1. Markdown:  https://github.github.com/gfm/
-2. Icons: https://coolsymbol.com/
-3. Header/Footer: https://github.com/kyechan99/capsule-render
-4. GitHub streak: https://github-readme-streak-stats.herokuapp.com/demo/
-5. Templates: https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/templates/Dum6o.md
-6. Badges: https://shields.io
-7. Stats: https://github.com/anuraghazra/github-readme-stats
-9.Snake game: https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg
-10. 42 badge:  https://github.com/oakoudad/badge42
--->

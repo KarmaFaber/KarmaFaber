@@ -1,0 +1,60 @@
+name: Profile metrics
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate dark metrics
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          committer_branch: main
+          user: KarmaFaber
+          filename: assets/metrics-dark.svg
+          template: classic
+          base: ""
+          config_order: repositories, languages, activity
+          plugin_repositories: yes
+          plugin_languages: yes
+          plugin_languages_colors: "0:#e6e9ef,1:#cbd2dc,2:#aab4c2,3:#8d99aa,4:#6c798b,5:#536173,6:#3f4b5c,7:#2b3545"
+          plugin_activity: yes
+          extras_css: |
+            svg { background-color: #14171f; }
+            h1, h2, h3 { color: #e6e9ef !important; }
+            .field, footer { color: #cbd2dc !important; }
+            .field svg { fill: #8d99aa !important; }
+            .label { background-color: #2b3545 !important; color: #e6e9ef !important; border-color: #465366 !important; }
+
+      - name: Generate light metrics
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          committer_branch: main
+          user: KarmaFaber
+          filename: assets/metrics-light.svg
+          template: classic
+          base: ""
+          config_order: repositories, languages, activity
+          plugin_repositories: yes
+          plugin_languages: yes
+          plugin_languages_colors: "0:#465366,1:#536173,2:#647184,3:#7a8798,4:#8d99aa,5:#aab4c2,6:#cbd2dc,7:#e6e9ef"
+          plugin_activity: yes
+          extras_css: |
+            svg { background-color: #f5f6f8; }
+            h1, h2, h3 { color: #1f2633 !important; }
+            .field, footer { color: #2b3545 !important; }
+            .field svg { fill: #647184 !important; }
+            .label { background-color: #e6e9ef !important; color: #1f2633 !important; border-color: #cbd2dc !important; }
